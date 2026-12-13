@@ -3,6 +3,7 @@
 # This review comes from the boss, who waited a century for an
 # audience and got about four seconds of one.
 # Two stars, because the farming at least showed commitment.
+# One star would have been kinder to the slimes.
 import os
 
 LINE = (
